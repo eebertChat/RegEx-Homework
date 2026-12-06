@@ -35,7 +35,7 @@ Let's break down the regular expression into its individual parts:
 
 Together, these components ensure that the entire string contains exactly three lowercase letters.
 
-## Testing the Expression
+### Testing the Expression
 
 - You can use [regex101](https://regex101.com/) to test your regular expressions.
 
@@ -65,33 +65,30 @@ For questions asking you to explain a concept or provide a real-world example, w
 
 ### Tasks
 
-**1. Match digits (1 point)**
+**1. Match digits**
 
 Write a regular expression that matches a string containing only digits.
 
-**2. Match a capitalized word (1 point)**
+**2. Match a capitalized word**
 
 Write a regular expression that matches a word beginning with a capital letter.
 
-**3. Match a US ZIP code (1 point)**
+**3. Match a US ZIP code**
 
 Write a regular expression that matches a five-digit US ZIP code.
 
-**4. Understand repetition (1 point)**
+**4. Understand repetition**
 
 Explain the difference between the `*` and `+` symbols in regular expressions.
 
-**5. Real-world applications (1 point)**
+**5. Real-world applications**
 
 Give one example of how regular expressions are useful in a real-world application.
 
 ## Submission Requirements
 
-- Submit your answers in ```homework.md```
-- Number your answers to correspond with the tasks.
-- Format regular expressions using Markdown code formatting.
+- Submit your answers in ```regex_homework.md```
+- Use the template(s) that have been provided.
+- Format regular expressions using Markdown code formatting. The regex fences have been provided for you.
 - Make sure your explanations are written in your own words.
 
-## Grading
-
-Each task is worth 1 point, for a total of 5 points.
